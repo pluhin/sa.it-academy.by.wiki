@@ -39,3 +39,45 @@ Pipelines:
 - Rollback if deployment failed
 - Notification
 - Performance testing for your Pipeline
+
+***
+
+## Example of project report
+
+**Project's reporter:** First Name, Surname
+
+**Group number:** m-sa2-XX-XX
+
+### Description of application for deployment
+
+- Name of application
+- Which programming language is this application written in
+- What kind of DB
+- Link on git repository/site/package repository
+
+### Pipeline. High Level Design
+
+_Scheme here_
+
+### Technologies which were used in project
+
+**Orchestration:** Jenkins, git runners, cron, kubeplayer ...
+
+**Automation tools:** Ansible, puppet, bash, python....
+
+**CI description:** by hook/schedule/poll, tests, checks ....
+
+**Deployment flows short description:** 
+
+How does new/upgrade deployment work
+
+
+**Rollback flow description and implementation:** 
+
+How does rollback work, triggers ...
+
+### Links
+
+[The link your repository of Pipeline code](#)
+[Another links](#)
+[Another links](#)
