@@ -6,13 +6,13 @@
 Example:
 ```
 10% = 1 
-15%=1.5 ~ 2
+15% = 1.5 ~ 2
 ```
 (be rounded by the rule of mathematical rounding)
 4. You can get + 0.5 or +1 point to your converted percent of passed homework, depends form successful of project presentation.
 Example: 
 ```
-83%  passed = 8.3
+83% passed = 8.3
 0.5 project 
 ```
 Finally:
