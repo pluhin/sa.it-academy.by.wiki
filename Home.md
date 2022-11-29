@@ -23,15 +23,17 @@ Finally:
 [Project description](https://github.com/pluhin/sa.it-academy.by/wiki/Project-plan)
 
 ---
-## How to send Home work
+## How to prepare Home work
+
+To submit you home work for review, you need to prepare PR by following below steps:
 
 1. Create fork from the main repository [https://github.com/pluhin/sa.it-academy.by](https://github.com/pluhin/sa.it-academy.by)
 2. Clone forked repository to your workstation (`git clone https://github.com/YOUR_GITHUB_ACCOUNT/sa.it-academy.by`)
-3. Checkout to branch `<YOUR_GROUP_BRANCH>`
-4. Create folder with your Name_LastName (As example: In my case, name will be `Siarhei_Pishchyk`). This folder will be your report's folders
-5. Inside your personal Create folder with name of your homework (Example: `02.Git.Local`)
-6. Put your files into it. Final path can be `/Siarhei_Pishchyk/02.Git.Local/README.md`
-7. Do not forget about rebase your fork/branch with main fork/branch (how-to demo [here](https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository) and [here](https://help.github.com/en/articles/syncing-a-fork)) from time to time
+3. Checkout to branch group branch `git checkout <YOUR_GROUP_BRANCH>`
+4. Create folder with your Name_LastName (example: name can be `Siarhei_Pishchyk`). This folder will contain your report's folders and files
+5. Inside your personal folder, create folder with name of your home work (Example: `02.Git.Local`)
+6. Make your home work there, or add files, include report in githubmarkdown formatting. Final path can be `/Siarhei_Pishchyk/02.Git.Local/README.md`
+7. OPTIONAL: Rebase your fork/branch with main fork/branch (how-to demo [here](https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository) and [here](https://help.github.com/en/articles/syncing-a-fork)) from time to time
 8. Make commit(s) and push
 9. On WebUI (github) make PR (Pull Request) into main fork and branch <YOUR_GROUP_BRANCH> from your fork and your <YOR_GROUP_BRANCH>
 10. Wait for review
