@@ -28,6 +28,9 @@ Finally:
 To submit you home work for review, you need to prepare PR by following below steps:
 
 1. Create fork from the main repository [https://github.com/pluhin/sa.it-academy.by](https://github.com/pluhin/sa.it-academy.by)
+> NOTE: please uncheck this checkbox:
+![image](https://user-images.githubusercontent.com/8258487/206268734-a01fa76a-af41-40eb-b713-3f2f19c98cde.png)
+
 2. Clone forked repository to your workstation (`git clone https://github.com/YOUR_GITHUB_ACCOUNT/sa.it-academy.by`)
 3. Checkout to branch group branch `git checkout <YOUR_GROUP_BRANCH>`
 4. Create folder with your Name_LastName (example: name can be `Siarhei_Pishchyk`). This folder will contain your report's folders and files
