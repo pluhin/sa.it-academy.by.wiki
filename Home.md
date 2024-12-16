@@ -20,7 +20,7 @@ Finally:
 8.3 + 0,5 = 8.8 ~ 9 
 ```
 
-[Project description](https://github.com/pluhin/sa.it-academy.by/wiki/Project-plan)
+## [Project description](https://github.com/pluhin/sa.it-academy.by/wiki/Project-plan)
 
 ---
 ## How to prepare Home work
