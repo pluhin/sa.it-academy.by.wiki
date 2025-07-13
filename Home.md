@@ -1,3 +1,5 @@
+## [Project description](https://github.com/pluhin/sa.it-academy.by/wiki/Project-plan)
+
 ## Final assessment
 
 1. Without final project you can get only 6.9 points - it will be not enough to get certificate, even if you have more then 75% successful passed homework.
@@ -19,9 +21,6 @@ Finally:
 ```
 8.3 + 0,5 = 8.8 ~ 9 
 ```
-
-## [Project description](https://github.com/pluhin/sa.it-academy.by/wiki/Project-plan)
-
 ---
 ## How to prepare Home work
 
