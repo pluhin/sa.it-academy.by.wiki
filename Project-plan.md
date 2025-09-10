@@ -1,83 +1,95 @@
+# Project Report Template
+
 ## Common
 
-Project demo should contain:
+The project demo should include:
 
-- scheme of flow/pipelines
-- repository of your code (pipeline)
-- working pipeline
-- demo shouldn't be not longer than 10 mins
+- [ ] High-level flow/pipeline diagram  
+- [ ] Repository containing pipeline code  
+- [ ] Functioning pipeline demonstration  
+- [ ] Duration **≤ 10 minutes**  
 
-Application requirements:
+### Application Requirements
 
-- Versioning
-- DB inside
-- User data
+- [ ] Versioning support  
+- [ ] Embedded database  
+- [ ] User data storage  
 
-> As example can be any from this list of [CMS](https://en.wikipedia.org/wiki/List_of_content_management_systems)
+> Example applications may include any item from this [list of CMS platforms](https://en.wikipedia.org/wiki/List_of_content_management_systems).
 
-## CI
+---
 
-Organize CI:
+## Continuous Integration (CI)
 
-- Git repository for application
-  - branches, README.md
-- Git repository for pipeline code
-  - branches, README.md
-- Push/merge/commit reaction
-  - Code validation
-  - Container deployment/image build
-  - Any kind of tests
+Design and implement CI:
 
-## CD
+- **Application Git repository**
+  - [ ] Branching strategy defined  
+  - [ ] `README.md` with description and usage  
 
-Develop and delivery CD solution for your application:
+- **Pipeline Git repository**
+  - [ ] Branching strategy defined  
+  - [ ] `README.md` with documentation  
 
-Pipelines:
+- **Pipeline triggers** (push/merge/commit):
+  - [ ] Code validation (linting, formatting, static analysis)  
+  - [ ] Container build and deployment  
+  - [ ] Automated tests (unit, integration, functional)  
 
-- Green deployment
-- Upgrade (keep user data)
-- Rollback if deployment failed
-- Notification
-- Performance testing for your Pipeline
+---
 
-***
+## Continuous Delivery (CD)
 
-## Example of project report
+Design and implement CD pipelines:
 
-**Project's reporter:** First Name, Surname
+- [ ] **Green deployment** (zero downtime)
+- [ ] **Upgrade flow** (preserve user data)
+- [ ] **Rollback mechanism** (automatic/manual rollback on failure)
+- [ ] **Notification system** (alerts on pipeline events)
+- [ ] **Pipeline performance testing** (execution time, stability)
 
-**Group number:** m-sa2-XX-XX
+---
 
-### Description of application for deployment
+## Example of Project Report
 
-- Name of application
-- Which programming language is this application written in
-- What kind of DB
-- Link on git repository/site/package repository
+**Project Reporter:** First Name, Last Name  
+**Group Number:** m-sa2-XX-XX  
 
-### Pipeline. High Level Design
+---
 
-_Scheme here_
+### 1. Application Description
 
-### Technologies which were used in project
+- **Application name:** `<insert name>`  
+- **Programming language(s):** `<insert language>`  
+- **Database type:** `<insert DB>`  
+- **Repository / site / package link:** `<insert link>`  
 
-**Orchestration:** Jenkins, git runners, cron, kubeplayer ...
+---
 
-**Automation tools:** Ansible, puppet, bash, python....
+### 2. Pipeline – High-Level Design
 
-**CI description:** by hook/schedule/poll, tests, checks ....
+*(Insert diagram here, e.g., PNG, Mermaid, PlantUML)*  
 
-**Deployment flows short description:** 
+---
 
-How does new/upgrade deployment work
+### 3. Technologies Used
 
+- **Orchestration:** Jenkins, GitLab Runners, Cron, KubePlayer, ...  
+- **Automation tools:** Ansible, Puppet, Bash, Python, ...  
+- **CI implementation:** Trigger type (hook/schedule/poll), tests, checks ...  
+- **Deployment flows:**  
+  - New deployment  
+  - Upgrade deployment  
 
-**Rollback flow description and implementation:** 
+- **Rollback strategy:**  
+  - Rollback process description  
+  - Trigger conditions  
+  - Implementation details  
 
-How does rollback work, triggers ...
+---
 
-### Links
+### 4. References & Links
 
-[The link your repository of Pipeline code](#)
-[Another links](#)
-[Another links](#)
+- [Pipeline code repository](#)  
+- [Additional resource 1](#)  
+- [Additional resource 2](#)  
